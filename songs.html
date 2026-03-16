@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Our Songs</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="music/background.mp3">
+</audio>
+
+<h1 class="heading">Our Songs ❤️</h1>
+
+<div class="song-list">
+
+<button onclick="playSong('song1.mp3')">🎵 Until I found You
+</button>
+<button onclick="playSong('song2.mp3')">🎵 I Think They Call This Love</button>
+<button onclick="playSong('song3.mp3')">🎵 Yellow</button>
+<button onclick="playSong('song4.mp3')">🎵 Pretty Little Baby
+</button>
+<button onclick="playSong('song5.mp3')">🎵 No One Noticed</button>
+<button onclick="playSong('song6.mp3')">🎵 Perfect</button>
+<button onclick="playSong('song7.mp3')">🎵 Ho Hey</button>
+<button onclick="playSong('song8.mp3')">🎵 Just The Way You are</button>
+<button onclick="playSong('song9.mp3')">🎵 Steal my girl</button>
+<button onclick="playSong('song10.mp3')">🎵 Those Eyes</button>
+
+</div>
+
+<audio id="songPlayer" controls></audio>
+
+<button class="back-btn" onclick="location.href='home.html'">
+Back
+</button>
+
+<script src="music.js"></script>
+
+<script>
+
+function playSong(song){
+
+document.getElementById("bgMusic").pause()
+
+let player=document.getElementById("songPlayer")
+
+player.src="music/"+song
+
+player.play()
+
+}
+
+</script>
+
+</body>
+
+</html>

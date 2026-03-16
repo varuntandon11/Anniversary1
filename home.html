@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>For You</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+
+<source src="music/background.mp3">
+
+</audio>
+
+<h1 class="heading">For You ❤️</h1>
+
+<div class="card-container">
+
+<div class="card" onclick="openReasons()">
+180 Reasons I Love You
+</div>
+
+<div class="card" onclick="location.href='memories.html'">
+Memories
+</div>
+
+<div class="card" onclick="location.href='songs.html'">
+Songs
+</div>
+
+<div class="card" onclick="openLetter()">
+My Letter
+</div>
+
+<div class="card" onclick="location.href='goals.html'">
+Couple Goals
+</div>
+
+</div>
+
+<button class="back-btn" onclick="location.href='index.html'">
+Back
+</button>
+
+<div id="popup" class="popup">
+
+<iframe id="pdfFrame"></iframe>
+
+<button onclick="closePopup()">Close</button>
+
+</div>
+
+<script src="music.js"></script>
+
+<script>
+
+function openReasons(){
+
+document.getElementById("popup").style.display="flex"
+
+document.getElementById("pdfFrame").src="pdfs/reasons.pdf"
+
+}
+
+function openLetter(){
+
+document.getElementById("popup").style.display="flex"
+
+document.getElementById("pdfFrame").src="pdfs/letter.pdf"
+
+}
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none"
+
+}
+
+</script>
+
+</body>
+
+</html>

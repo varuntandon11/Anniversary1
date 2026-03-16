@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Couple Goals</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="music/background.mp3">
+</audio>
+
+<h1 class="heading">Our Couple Goals ❤️</h1>
+
+<div class="goal-box">
+
+<p id="goalText">To meet each other once before the second anniversary</p>
+
+</div>
+
+<button class="next-btn" onclick="nextGoal()">
+Next
+</button>
+
+<br><br>
+
+<button class="back-btn" onclick="location.href='home.html'">
+Back
+</button>
+
+<script src="music.js"></script>
+
+<script>
+
+let goals = [
+
+"To meet each other once before the second anniversary",
+
+"To stay with each other regardless of the situation",
+
+"To Support each other's dreams",
+
+"To have at least one movie night, date night, and games night in two months",
+
+"To continue showing efforts for each other through letters, emails, and poems."
+
+]
+
+let index = 0
+
+function nextGoal(){
+
+index++
+
+if(index < goals.length){
+
+document.getElementById("goalText").innerText = goals[index]
+
+}
+
+else{
+
+document.getElementById("goalText").innerText = "Forever Together ❤️"
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
